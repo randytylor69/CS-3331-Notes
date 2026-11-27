@@ -1,3 +1,12 @@
+
+# Church Turing Thesis
+---
+$$ \text{Algorithms are Turing Machines.} $$$$ \text{If we can build TM's to do something, then our computers can do the same thing.} $$
+
+- We encode our Turing Machines to pass it as an ==🔴input string== to our computers
+
+# Encoding
+---
 Turing Machine encoding is the same as turning TM -> strings ($M \rightarrow w$), helps us solving complicated problems. So which part of the Turing Machine tuple should be encoded?
 $$ (K, \Sigma, \Gamma, \delta, s, H) $$ 
 Everything -  but mainly $K$, $\Gamma$, $\delta$.

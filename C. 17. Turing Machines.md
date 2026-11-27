@@ -8,17 +8,15 @@ $$ (K, \Sigma, \Gamma, \delta, s, H) $$
 - $\delta$ is the transition function of:
 $$ (q_0, \: \Gamma_0) \: \Rightarrow \: (q_1, \Gamma_1, \leftarrow \text{or} \rightarrow) $$ Which reads: *starting from state $q_0$ on tape char $\Gamma_0$, goes to state $q_1$ and rewrites $\Gamma_0$ to $\Gamma_1$, move tape head left or right*. 
 
-# Useful Notations
+# Useful Sub Machines + Notes
 ---
-	
-| Machine                      | Meaning                                                                                                                                                                         |
-| ---------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| $R_{a, b}$                   | 1. Go right until first occurrence of $a$ or $b$                                                                                                                                |
-| $L_{x \leftarrow a,b}$       | 1. Go left until first occurrence of $a$ or $b$<br>2. Set $x$ to that value                                                                                                     |
-| $L_{x\leftarrow a,b} \: R x$ | 1. Go left until first occurence of $a$ or $b$  %% this is the same as above%%<br>2. Set $x$ to that value %%still the same%%<br>3. Write $x$ value to the square on the right. |
-| $\# R_{\square}$             | 1. Write hash<br>2. Go right until seeing $\square$                                                                                                                             |
-|                              |                                                                                                                                                                                 |
-| $R_{x \leftarrow \neg \#}$   | 1. Go right until first occurence of non-hash symbol<br>2. Set $x$ to that symbol                                                                                               |
+> PLEASE MEMORIZE THESE 
+
+| Machine                                                                  | Meaning                  |
+| ------------------------------------------------------------------------ | ------------------------ |
+| $> RL$ <br>$\hspace{0.5cm} \downarrow \square$  <br>$\hspace{0.5cm} y/n$ | Checks if $w = \epsilon$ |
+|                                                                          |                          |
+- To compute multiplication / division, it's somtimes necessary to reuse existing symbols. 
 
 # Computing a Function
 ---
