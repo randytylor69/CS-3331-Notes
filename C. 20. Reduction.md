@@ -1,7 +1,7 @@
 > Reduction is **proof by contradiction**: to show $L_1$ is not decidable, we assume it's decidable. That means we can use its decider $B$ as a **subroutine** that allows us to build a decider $A$ that decides $\text{HALT}$. But we know $\text{HALT}$ is undecidable, so $A$ doesn't exist, therefore $B$ doesn't exist, therefore `problem_2` is not decidable. 
 # The Strat: Prove $L \not \in D$
 ---
-1. Assume TM $Oracle$ that decides $L$ existsi.
+1. Assume TM $Oracle$ that decides $L$ exists, reduce $HALT \rightarrow L$. 
 2. Writes the reduction function $R(\langle M, w \rangle)$ 
 	1. Construct $\langle M_\# \rangle$, where $M_\# (x)$ works as follows
 	2. ... (usually you will run $M$ on $w$ plus 2~4 extra steps)
